@@ -1,7 +1,7 @@
 # Reto FTP · Servidor FTP corporativo (Estudio Creativo Galaxia)
 
 Servicios en Red (MP0227) · UD4 · Práctica 3 · IES de Teis · Curso 2026/2027
-Alumno/a: Anyel Haar
+Alumno/a: José Anyel Arauz Haar
 
 ## Sistema elegido
 
@@ -52,7 +52,7 @@ Las tres están en la red interna de VirtualBox. El nombre `ficheros.empresa.tes
 
 Plataforma elegida: **GitHub**. Es la más utilizada, es gratuita y no necesita instalar nada en el servidor.
 
-URL del repositorio: `PEGAR AQUÍ LA URL`
+URL del repositorio: https://github.com/joseanyelarauzhaar-star/reto-ftp-haar-anyel-
 
 ## Contenido
 
